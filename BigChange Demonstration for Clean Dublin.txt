@@ -1,0 +1,978 @@
+>>Kenneth Scally	00:00
+Can you hear me? I can hear you, yeah. It's just I don't think Kenneth can hear either. I can hear you now. Can you hear me? Oh, perfect. There we go. Yeah, you got us. How are you doing?
+
+>>Ellis Whelan	00:09
+You okay?
+
+>>Kenneth Scally	00:10
+Yeah, yeah, yeah. Good, good. Do you want a lawyer to come on? Yeah. I just want for a lawyer to come on. She must have the invoice. What was that? Sorry.
+
+>>Ellis Whelan	00:23
+One more person we're waiting for, do you say?
+
+>>Kenneth Scally	00:24
+Yeah, there's one more person. Jude, come on. Yeah, I'm just fine.
+
+>>Ellis Whelan	00:28
+Hand fire. Okay.
+
+>>Kenneth Scally	00:47
+Yeah, you can start. You can start the demo anyway, yeah?
+
+>>Ellis Whelan	00:51
+Yeah, yeah, absolutely fine. Well, I'll just ask the sort of first questions anyway. Oh, somebody's... Oh, no, it's not. So yeah, but in terms of obviously Bigchange, I know obviously you came through and spoke to my colleague, Naomi, who booked you in with myself. Yeah. But in terms of Bigchange itself, how did you sort of hear about us? Was it just a referral from another business or did you just sort of hear about us through all that?
+
+>>Kenneth Scally	01:11
+Chachi Pt. Chachi Pt. Chachi Pt. Chachi Pt. Chachi Pt.
+
+>>Ellis Whelan	01:13
+Chachi Pt. Yeah, we're getting that more and more, to be fair, nowadays with everybody using Ai. But yeah, so perfect. So I suppose from what you guys do and what you'd need from a system, from sort of what you're using now, do you have the software in place? Is it something that you're using or...
+
+>>Kenneth Scally	01:30
+So basically, so we're a cleaning company. Yeah.
+
+>>Ellis Whelan	01:35
+And we're based in Dublin.
+
+>>Kenneth Scally	01:36
+So basically, we're kind of using a combination of Connect Team And Setmore together. And so we're looking for kind of... Setmore isn't really kind of built for what we're using it for. Yeah. It's more of a kind of a static business appointment system rather than having teams out on the road and stuff like that. Yeah, absolutely. So look, we're keen to kind of see what you guys have. One of the main, one of the key things that we need, obviously, is we have groups of bands. We want to be able to monitor the stock that the people are using. We want to be able to kind of obviously be able to put customers in and do residential and commercial. Perfect. And then we kind of have, let's say, for instance, monitor the staff as well. So when staff are coming on the job, we want them to be able to clock in, clock out kind of thing. The key thing for us is the ease of use. Like obviously, from a backend perspective, from an admin perspective, we're able to use it. But the kind of staff that we're using or that we have are kind of... Like they wouldn't be kind of well up tech -wise, you know? So we kind of, we need to make sure that when they are using this, it's going to be kind of really easy for them as well.
+
+>>Ellis Whelan	03:04
+It's got to be user -friendly. No, 100%. Yeah. 100%. So everything that you're sort of saying now is perfect for what we do.
+
+>>Kenneth Scally	03:12
+Karen, did I miss anything there?
+
+>>Karen Fitzsimons	03:15
+No, no. That's that in a nutshell, basically. Yeah.
+
+>>Ellis Whelan	03:18
+No, good stuff. Good stuff. And I suppose from other things that would be helpful as well from us to know is, you know, when people are going onto site and clocking on to jobs, I'm guessing they've got some sort of job sheet that they're due to fill out on there, or is it just...
+
+>>Kenneth Scally	03:33
+Well, that's the other thing as well. So we'd like to kind of... So when the client makes a booking and the booking comes through to us, it goes into the system. And then obviously, so what we're doing is we're bringing in a process where the client will fill out a form, basically the name, address, phone number, email, what kind of job they want. Like in the house, is it a deep clean? Is it just a regular clean? Do you want beds changed? Stuff like that, you know. And then at least then all of those notes can be quickly put in to the relevant application we're going to use. And then when the client or when the workers come on site, they have all the client notes there. Right.
+
+>>Ellis Whelan	04:15
+Okay.
+
+>>Kenneth Scally	04:16
+Is that something you guys do as well?
+
+>>Ellis Whelan	04:19
+Yes and no. So the way that it sort of works in big changes, what it won't do is also schedule a job for you because it requires some form of human interaction to find out, to make sure that the calendar space is going to be available.
+
+>>Kenneth Scally	04:32
+No, that's fine. We get that. And to be fair, I think that's better because if it's a case that people are picking their own calendar, it'll just end up a mess.
+
+>>Ellis Whelan	04:41
+Yeah, exactly. It needs some sort of oversight just to make sure that it's scheduled efficiently. But yeah, in terms of like a job report and then the full breakdown and confirmation for the customer of when and where their job's going to take place and then like a link to be able to confirm it. That's absolutely fine. We can do that. No problem.
+
+>>Kenneth Scally	04:57
+Yeah. And one of the things about...
+
+>>Kenneth Scally	04:58
+As well as the Hours. So when we're kind of making pay, or when we're kind of, the job is finished, we invoice the client. And then obviously then we'd like to be able to see the staff and how much hours they've done this week versus the jobs and so on and so forth. And I mean, because the staff generally don't get paid in between jobs, only the recruiter does. So we have to - Yeah, absolutely fine.
+
+>>Ellis Whelan	05:19
+So we've got a good thing to combat that. So when the guys arrive on site anyway, to be able to access all of the things that they'll need on a job, they have to click start job on the tablet. Now what we'll do is we'll track it between when they've, you know, the jobs will be the source of truth for that. So when they're completing jobs, because they've had to click start and finish job, that will be full -time tracker to see exactly how many hours they've actually worked for you.
+
+>>Kenneth Scally	05:43
+Okay, okay. Can you have multiple people doing the same job or do you have to do it multiple times? How does that work? Yeah,
+
+>>Ellis Whelan	05:51
+Yeah, you can have multiple people doing the same job. What we do is we have one lead, what we call resource. So there'll be one lead on that, which will be the main person who's filling out all the job information, taking pictures maybe, doing the signatures. And then what we do is we bolt on other people within the system to go as what we call an assistant, which just means that it will then schedule out other people in the diary to the same job. But it just means that one person will have the primary functionality to be able to complete the job and fill out the worksheets, et cetera.
+
+>>Kenneth Scally	06:21
+Yeah. And that can be done multiple times, multiple assistants?
+
+>>Ellis Whelan	06:25
+Yeah, you can do, yeah, as many as you want, yeah.
+
+>>Kenneth Scally	06:27
+Okay, just the other guy that's online is Elia. Elia, just if you want to have a look and if you have any questions at all, please feel free to kind of, yeah. Yeah, absolutely.
+
+>>Ellis Whelan	06:41
+By the way as well, can you see my screen? Yeah.
+
+>>Kenneth Scally	06:44
+Perfect.
+
+>>Ellis Whelan	06:45
+I can't see you guys now. To be fair, I couldn't anyway, but it doesn't really matter. But basically if you have any questions throughout the demo, just interrupt me and I'll just jump in whenever you want and we'll go through any of the bits and bobs and a bit more detail if you want to touch on anything in particular, I'll go through. So yeah, So if you do have any further questions, just stop me where I am.
+
+>>Kenneth Scally	07:04
+Can I ask just before you start, is it suitable for people using it for, you know, the smaller home jobs and commercial jobs?
+
+>>Ellis Whelan	07:13
+What's that? Sorry, I missed the first part of that.
+
+>>Kenneth Scally	07:15
+Is it suitable for like residential, small jobs and commercial?
+
+>>Ellis Whelan	07:19
+Yeah, absolutely. Yeah, yeah.
+
+>>Kenneth Scally	07:21
+Okay.
+
+>>Ellis Whelan	07:21
+It's built for, the Bigchange system is built for commercial residential. And it's mainly built for businesses that have a very busy diary, is the sort of long and short of it. It's where you have multiple jobs per day. You know, you need to be able to optimize routes to make sure you're taking time and cost effective routes to jobs to make sure that you can do them efficiently with planned durations in there. You know, you've got a few bits of worksheets that guys need to fill out. It needs to be easy enough for them to fill out in the road and super easy for you guys in the back office if you need to change any scheduling jobs or, you know, pop any reactive ones in there as well at the same time. It's sort of built for a busy diary with multiple jobs, multiple people to manage within that site as well. You know, send them out to the right place and ever -changing moving parts as well, really. So if the guys need to, you know, attach things onto jobs as a consumable to be able to charge for, it can look at your margins on that job. If you charge travel time, we can build that into the job as well. And, you know, all these things are supposed to, you know, it's supposed to make life a lot easier. And it's designed to run for.
+
+>>Kenneth Scally	08:21
+So this, sorry, sorry to interrupt you, this can do kind of, so can we go in and we can say, okay, look, the staff is this rate, the job is this rate, and it can actually discover the margins that we're making?
+
+>>Ellis Whelan	08:37
+Yeah, yeah, absolutely.
+
+>>Kenneth Scally	08:39
+Okay, well, that's really good. Yeah, that's a good reporting tool because if we're able to kind of have a dashboard to kind of have a look at the, kind of the overall kind of profit we're making, or even a team, how much profit a team is making and stuff like that, that's really, it gives us a chance to make some informed decisions. Yeah, 100%. Can I put in all the equipment as well? Like, obviously you can do consumables. Can you add in what equipment is needed for what job?
+
+>>Ellis Whelan	09:05
+Yeah, absolutely.
+
+>>Kenneth Scally	09:07
+Okay, sounds good.
+
+>>Ellis Whelan	09:08
+Yeah, we also have this. So I don't know if, you can see this, can't you?
+
+>>Kenneth Scally	09:12
+Yeah.
+
+>>Ellis Whelan	09:13
+So I'm in my Bigchange test site right now, is anybody in the call? Does anybody use AI?
+
+>>Kenneth Scally	09:19
+Yeah, we all do.
+
+>>Ellis Whelan	09:21
+Right, perfect. So Bigchange is the only job management software, and we've had this release three weeks ago that has Ai built into the system. Now it's not just an Ai bolt -on, so we don't just plug your Bigchange into a different Ai, it's Bigchange Ai. So it's been developed by a team of developers in Montreal in Canada, and Bigchange has essentially got its own brain that works within that with Ai. So what it does is it looks at all of your data, and what it does, it allows you to create bespoke reports. So you can basically ask it anything. So these are ones I've just created before this for different meetings.
+
+>>Ellis Whelan	09:57
+Meetings, but you have got a chat bot within the system as well. So you can essentially chat with the Bigchange system and ask it something. So they're like, show me my most profitable team out in the field last week and how well they attended site between booking and attendance and were they late? And it'll produce you a bespoke report based on all of this information. And where we were talking about before, where we were looking at like job financials or quote performance or sales pipeline, for example. So if you want to see margins and stuff, you just click this dashboard again and it'll just produce you a fully fully produced dashboard with your top performers of jobs that are obviously out there in the road doing jobs and how much they've made for you. You know, the net job revenue, predicted cost, you know, all of the job costs of what you do in between months, you know, your job versus actual net margin. So what we plan to make on jobs versus as we've gone on and attach materials to it. And then you've got your group job financial lines and all of these are completely bespoke. You've got, you've then got another, you know, 20 plus filters to be able to use and filter all of this data between itself. So, you know, you can have the financial status is equal to, you know, invoice store, you know, waiting for an invoice financially incomplete. So everything that we still need to, uh, everything that we still need to, uh, update and get paid for, for example. So we'll wait for it. We've got all these outstanding.
+
+>>Kenneth Scally	11:16
+And handle the payments as well. The whole way through. Does it handle the payments? Yeah.
+
+>>Ellis Whelan	11:20
+Yeah. It's a full job management system. So you should only ever need Bigchange and a financial package. What financial package?
+
+>>Kenneth Scally	11:26
+We have Sage cloud.
+
+>>Ellis Whelan	11:28
+Sage cloud. So Bigchange has got a one way integration with Sage cloud, but it's got a two way integration with Sage 50.
+
+>>Kenneth Scally	11:35
+Okay. When you say one way, it'll, it'll, it'll, it'll, uh, it'll push the data out, but it won't take the data back in.
+
+>>Ellis Whelan	11:42
+It will take the data back in. Yeah. One way just means that it won't talk. It won't do it automatically. So essentially if it was Sage 50, if you were to create a contact in Sage, it will just create that contact automatically in Bigchange. And if you get a invoice created in Bigchange, it will automatically create that document in Sage. And if it gets paid into Sage, it will then mark that as paid in Bigchange. That's like a two way integration. Whereas a one way integration is you get your financial documents. So if I come to here and I go financial documents, if you can see all these, these are basically all my quotes, but if I change it to invoices, I can see all my invoices. I can filter it to the statuses sent or they've been sent, but they've not been paid or accepted. So I can then filter it to that. These are all my outstanding invoices to be paid. And then from here I can just export that. So it's basically going to say, where do you want to export this? And are any of you familiar with our Csv files? So this will export this into a Csv file that Sage likes. So it will basically send with all this information in a Csv file that Sage is compatible with. And then all you have to do is push it into Sage And it's there. So that's a one way integration.
+
+>>Kenneth Scally	12:47
+Are you creating an Api at all, or do you have any plans on that in the roadmap?
+
+>>Ellis Whelan	12:51
+For Sage cloud?
+
+>>Kenneth Scally	12:53
+Yeah.
+
+>>Ellis Whelan	12:53
+No, not for Sage cloud. We are a platinum partner with Sage, but they don't see the value in linking it with Sage Cloud, unfortunately. Tried to do it before, but they've just said that for the cost for their part. By the way, we've got open Api, so we can literally plug into whatever lets us in.
+
+>>Kenneth Scally	13:09
+There's no cost on our side, but - We could probably look at doing something maybe on a weekly basis, maybe just to - Then you could, Yeah, you could absolutely do that.
+
+>>Ellis Whelan	13:20
+What you could do is as well, you can always save these. So let's say if you want these filters to be saved as a week on week. So if we go back to like Friday, for example, and then relook at what we're due to invoice, you can have this set as a favorite. So whoever's, anybody in the business working in the back office can have favorite views, which is basically shortcuts to any part of the system. So if you look at the top right tab here, you've got a star and this just allows you to then create little shortcuts. So if you want to say, you know, all of my quotes that have been accepted, as soon as you click that, it'll just re -filter everything And it'll take you to a page that's got that filter applied to it. So basically anybody can have their own sort of favorite views and shortcuts. All you do is just click this button and you can set up a tab to be able to slot it into that little star there. So if you do click it, you can either have setups of shortcuts that are for everybody or just for you. So nobody will be able to see this filter because it's only in your site or everybody's got access to this filter.
+
+>>Kenneth Scally	14:14
+So it's completely up to you. And I just noticed up here, you have a CRM tab. Does that allow you to put in your pipeline?
+
+>>Ellis Whelan	14:22
+Yeah, absolutely. So Bigchange can handle CRM from a normal contact base and it's a fully built CRM. So fully fledged. So you can have all types of contacts in there. You can manage them and you can have geolocations of jobs with satellite views based on where that job is. You can quite clearly highlight around sites exactly where it is they need to go, especially like this, where you're working in the middle of nowhere.
+
+>>Kenneth Scally	14:43
+Does it integrate, let's say, is it like a Google Maps situation where they can find where the job is, true or not?
+
+>>Ellis Whelan	14:49
+Yeah, it's exactly that. So we've got a platinum integration with Google Maps and Google Web and it means that the guys can obviously have clear...
+
+>>Ellis Whelan	14:56
+Indicators using, we can even use what three words on a location to be able to locate where the site is, let's say if it's a remote location. And then also you can have the fact that when obviously you are scheduling these jobs out, the guys can use SatNav through Bigchange and it can do stuff like send automatic messages. Do you know, this is what we get massive, massive feedback on for residential customers. So, you know, if you order like an Amazon or a Dpd parcel and then 20 minutes before they arrive, somebody else, it'll send you an automatic text and say, Ellis is going to be with you in 20 minutes. So Bigchange does the same thing. So when you're using the SatNav through Bigchange, it basically will look at the estimated time of arrival and it can do stuff like set up like an automatic message to fire out. So you can just to show you how it looks, because I know I'm explaining into a little bit of thin air here. So if I go to my jobs, so these are all the previous jobs I've done at a site, which you'll always have information for and you can view anything on there. But if I was to set a new job up, all I have to do is select this button here and you can basically send an automatic message that you can create to anybody at a residential or commercial address and you set the geo location. So let's say on this one, it's five miles. So what it'll do is when the engineer, sorry, engineer, when the field operative is navigating to this site, what it'll do is when they fall into a five mile radius of this site, it will automatically send your site contact a message to say how long you're going to be for the arrival. The good thing is it never gets it wrong because it's taking it off their SatNav that they're using. And you can use the SatNav on Bigchange through Google Maps or you can use Waze. And it's all live traffic information as well.
+
+>>Kenneth Scally	16:37
+Brilliant. No, that's absolutely fantastic. How do you do cash payments if they get paid cash or something on the job?
+
+>>Ellis Whelan	16:44
+Payments is a little bit of the one where basically we would go to the financials on the job. So if I go to this one again, there should be some financials on here. And if I do, oh wait, there's not. Let me go to one that I know there is. I go to this one, for example, here should be a financial doc. So if I go to these quotes and invoices, what you'd probably do is you'd create an invoice. And then obviously if you are to send that or if it gets paid in cash, you would just mark that as financially complete. So you can do it on the job level as well. So if I go to this job, let's say, and they've actually paid it, what I can do is I can go to the view tab and I can mark that as financially complete. So if they've, and then you can say, you know, paid cash and then save that. And that will then save that as a financially complete job. So then if you are to then filter by the jobs that have been paid, this one will now show up.
+
+>>Kenneth Scally	17:40
+Is this easy for them to go to use on their phones or is it better to have like an Ipad or something like that?
+
+>>Ellis Whelan	17:45
+It's absolutely, completely your choice. So Bigchange is compatible either. I would always say for my, it depends who's using it. I mean, I would rather use it on a tablet just because the screen's bigger. So it's a lot easier to use. But obviously maybe 70 % of Bigchange users use phones just because, you know, the guys prefer phones. It depends what job they do. You know, some people don't want a big tablet on them. Some people do. So it's completely up to you, I suppose. If you do, if you don't have hardware, we do sell hardware as well. So it's an option if you want it. But yeah, you don't have to take it. The guys can...
+
+>>Kenneth Scally	18:22
+Oh, I'm sorry. And the person wants to pay by card in person there, how do they handle that?
+
+>>Ellis Whelan	18:27
+So we have a partner of Stripe Payments, if you're familiar with them. So we can put a Stripe link onto your Bigchange system as well. So that if they do want to, they can take contactless and card payments out in the field. And if they do take that, it will also bolt onto the job and it will then mark that as a financially paid job.
+
+>>Kenneth Scally	18:47
+Yeah, we have Stripe Payments.
+
+>>Ellis Whelan	18:48
+We can link that into your Bigchange site.
+
+>>Kenneth Scally	18:51
+So rates in and stuff, can you put like 13 .5 % in for Vat and include that?
+
+>>Ellis Whelan	18:56
+Yeah, yeah, absolutely. All of your VATs and everything can be completely... So to show you how you create a financial document, by the way, so just to give you a bit of clarity on the level of financials that you can take it to. So we can have pre -agreed rates for jobs that we do at sites. So you can have, for a specific type of job, you can add specific rates of a fixed price for this contact. If you have a specific rate per mile, first hourly working rate, and then after the first hour, this can all apply to anything that you do here by job. So if you add one, you can say, for any job that we do, that is going to be a clean of any type. We can say that we're going to do, let me just choose a standard weekly clean. So if I choose a weekly clean on a Wednesday, Thursday from nine till five, we charge this customer a set rate of 80 quid. And then basically what we'll do is we'll then save that. So now anytime I do one of these jobs...
+
+>>Ellis Whelan	19:55
+Of these jobs between these days and times, it will charge that automatically to the job. So it will then have anything that you want set up there, whether it's VAT rates, et cetera, or specifics in there as well. So if you want a specific VAT code on there, again, you can apply that to any of these. If it's going to be a nothing or if it's going to be a 20 % standard, again, you can apply that and it will also apply that to the job as well. So basically what it means is once you complete a job, so once anybody in the field clicks complete job, you come to a financial tab and it will already be there in the job itself. So it's very, very easy. I will show you how all this works, obviously, rather than just talking it into a non -existence. But yeah, it's a very, very, very sophisticated system and it can handle a lot. So Yeah,
+
+>>Karen Fitzsimons	20:43
+It's something...
+
+>>Ellis Whelan	20:44
+How many teams do you have out in the field?
+
+>>Kenneth Scally	20:45
+What we have concerns about is that, I suppose, a lot of different foreign nationals and stuff working on - Non -techy people. Non -techy people out on the field. So they find they struggle with what they have at the moment anyway. So like - Yeah.
+
+>>Ellis Whelan	21:01
+One thing I'd say is, by the way, is the back office side is a lot different to the field side. The back office is the engine room. The field side is supposed to be super simple. So for them, what we do is - Can you have a look at what it would look like for them? Yeah, yeah, yeah. I'll show you absolutely everything. So basically, just to give you an idea of how configurable Bigchange is. So to explain how a job works, just before I show you, because it will give you a bit of context before, obviously, we then go schedule a job, let's say. So what we do is we attach worksheets to jobs. Now, a worksheet, by the way, is just a list of questions that the guys need to answer to produce a job card. So it might be, have you arrived on site? Yes or no. Have you got the correct equipment? Yes or no. Please take a photo before, take a photo. Please take a photo after, please sign the job off. So it could be as simple as that, if that makes sense. And what we do is we just set up a worksheet and you can change, add, edit, do anything you want with these worksheets are completely up to you. These are just loads of random ones I've got. But for example, if we do a, I'm going to create a worksheet called this, if that's okay with you guys. And then I'll save it. And then what I'll do is I'll find that now and I'll just basically build the worksheet. So what we'll do is we'll attach this to a job. So we'll do it all together. So we'll create an actual job. So what would you need somebody attending site to answer on a job? I'm guessing it might be, have you got the correct equipment for this job today?
+
+>>Kenneth Scally	22:33
+Yeah. Have you arrived on time? Do you have the correct equipment? What's the job like, you know, completed on time or whatever kind of thing, or will it go over time?
+
+>>Ellis Whelan	22:43
+If it goes over time, it will then start adding the extra hours cost on there if you want it to. And it will also just allow the job to carry on and just go over the plan duration of time.
+
+>>Kenneth Scally	22:53
+Okay.
+
+>>Ellis Whelan	22:54
+Completely up to you. And again, if you want to charge for it, you can, if you don't have to charge for it, it won't.
+
+>>Kenneth Scally	22:58
+So you can have a project rate or it just follows on? Yeah, absolutely.
+
+>>Ellis Whelan	23:02
+Yeah. Yeah. Yeah.
+
+>>Kenneth Scally	23:02
+Send a notification to the people to let them know that you, like, let's say you have a half an hour left on this job, are you up?
+
+>>Ellis Whelan	23:11
+Say that again. Sorry. I missed a little bit of that.
+
+>>Kenneth Scally	23:12
+Let's say I'm on the job and there's, I know the job is going to finish, or I'd say I'm just walking away and there's a half an hour left on the job. Will I get a notification saying, look, the job's nearly finished in half an hour or?
+
+>>Ellis Whelan	23:24
+There's an alert that we can set up. Yeah. So you can get an alert set up to say there's only a small period of time left on your job if you want to. But again, obviously every job will have a planned duration of time anyway. Yeah, exactly. But to show you what a worksheet looks like. So we'll design this and we'll send somebody out, which will be me, off to do this job. So first question is going to be, and this is how easy it is to do, by the way. Have you arrived on site is the first question. Now, what we can do is we just determine the answer that they give us. So we can have a yes or no question. We can have, you know, a list question. So the question might be, you know, yes, no, maybe, sort of thing. And it just means that they've got different outcomes. Now, what we can do is, and we're the only job management software in the market that does this, is we can do mandatory workflows. So it basically means there is absolutely no way for them to shut this job down until they've done this. So for example, if you want before and after photos, if you make this question a photo and make it mandatory, there is absolutely no way they can shut this job down until they've done that. Okay.
+
+>>Kenneth Scally	24:27
+Okay.
+
+>>Ellis Whelan	24:28
+But for people that, yeah, you might not say, you know, it might be, we don't need that, but if you do, and you want to make sure that things are definitely captured on jobs.
+
+>>Kenneth Scally	24:37
+They'll probably just turn off their phone and start working. Say that again. They'll probably just turn off their phone and start working. Yeah.
+
+>>Ellis Whelan	24:45
+Unfortunately, they won't be able to, they won't be able to prove they've been there then. Two different ways. But yeah, I mean, you can do it. You don't have to do it. It just means that if you need something capturing a hundred percent, there's the, you know,
+
+>>Ellis Whelan	24:54
+You will get that information back if that makes sense. So the first question, we won't make it mandatory, but we will make it a yes or no question. So have you arrived on site? Yes or no? Save. That's the first question. So the second question might be, have you got the correct spring?
+
+>>Ellis Whelan	25:16
+Again, yes or no? Second question. That's as easy as it is. And then, you know, please take the full photo. Photo question. Very simple. And then save it. There's your photo. You know, what did you do today? And then it's gonna be a text box, so it can just let them just free type, and they can just tell us what they've done. We can also then say, you know, please take half the photo.
+
+>>Ellis Whelan	25:49
+Photo question. And then you might want the site operator to sign that job off, for example. You know, please sign job off. Make that a signature question, so it's just gonna let them sign it. And then save it. And that's the job sheet of what the guys need to do. That's it done. Again, if there's more in there, you can just add, you can change these questions. You know, you can edit them. You can change how often they appear, where they appear. Yeah, it's completely up to you. So Yeah,
+
+>>Kenneth Scally	26:19
+So if I go on a bit more for a moment.
+
+>>Ellis Whelan	26:22
+Say that again, sorry.
+
+>>Kenneth Scally	26:23
+Oil assistance at the end of time. It does. I thought you said, can you take the payment on site when they're out and about? Yeah, yeah, absolutely.
+
+>>Karen Fitzsimons	26:30
+It did eliminate an awful lot of back and forth Whatsapps Anyway, that's for sure.
+
+>>Ellis Whelan	26:34
+That's 100 % what it's designed to do. That's absolutely what it's designed to do. You know, you won't need Whatsapp at all, really. We do have a messaging function within Bigchange as well, so you can actually send messages out to the guys in the field, as if you were doing it on Whatsapp and you'll have all of your red receipts, all of your communication, date and time stamps as well.
+
+>>Kenneth Scally	26:51
+Can I have a look at the stock and the assets part as well?
+
+>>Karen Fitzsimons	26:55
+Can I just have a quick look before we move on to that on the schedule? How do you recommend scheduling? Like, can I just see if you had, say, a 15 -hour job, but you were sending like three people to it, how do you schedule that and what does it look like?
+
+>>Ellis Whelan	27:12
+Right, perfect. So what I'm going to do is just to give you an idea, I'm going to just create, I'm going to send this job out, so for you guys, but I'm going to create the job that we're going to do And then I'll go do it, if that's okay. So the job type is what we're going to go do. So we create a job type and that's going to be the same name we'll call it. We'll then apply that worksheet. So every time we now do this job, this will automatically appear on this job, this worksheet we've just designed. So every time you now schedule this job, you don't have to worry about, you know, putting the right work on it. It will automatically apply to that job. And then if they've completed the job, it will be complete and if they can't, you know, unable to complete the job. And that's just a positive and negative result for them. And then this is where we were talking about earlier, do you know when you've got an automatic rate that applies to a job, where we add this into the financials. So the financials of this job, let's say, so if I now find this, every time we do this job, we're going to automatically apply a specific rate to it. So we're going to say a fixed price for this job is 120 pounds, let's say. And then we'll save that. So now when I complete this job, which we're going to go do now, this will automatically apply to the job. You'll see once I've finished it, it will just be there as a line item ready to invoice for. So if I now go to my schedule.
+
+>>Karen Fitzsimons	28:31
+Well, can you put in an hourly rate as well? Because like sometimes they might.
+
+>>Ellis Whelan	28:35
+Yeah, a hundred percent.
+
+>>Karen Fitzsimons	28:36
+Yeah, absolutely.
+
+>>Ellis Whelan	28:37
+Yeah, yeah. So we can even say, you know, for the individual or the job itself. So if I go back to that job type, I can then find the job type and then say, we're actually going to do an hourly rate. So we'll say the hourly rate or your rate per hour, again, can be a fixed rate. So first hour working rate here, we can say it's going to be a 50 pounds. After you've worked an extra hour, we can do it at 60. So now it's also going to apply that. So it'll have a very clear indicator of what we're doing there. So it's very, very easy to do. So if I go to my schedule, what I'm going to do is I'm going to schedule a job.
+
+>>Kenneth Scally	29:15
+Just while you're on the rate there, I just wanted to ask you something. So let's say, for instance, for instance, if you talk about the hourly rate, right? So let's say we charge maybe like 29 Euro an hour, let's say, right? Per cleaner. But we'd have four cleaners going on to do a job. So let's say we get a 16 hour job. We'd have four cleaners going on at 29 per hour per cleaner. And we do it in four hours, but it will be a 16 hour job. Does that make sense?
+
+>>Ellis Whelan	29:46
+Yeah.
+
+>>Karen Fitzsimons	29:47
+That's where we're getting, you know, complications because it's been scheduled as a 16 hour job.
+
+>>Karen Fitzsimons	29:53
+16 -hour job, but really they're only going to be there for, you know, four hours because it's four of them or what, you know what I mean?
+
+>>Kenneth Scally	29:59
+Yeah. Yeah.
+
+>>Ellis Whelan	30:00
+So instead of, we wouldn't, you wouldn't need to schedule a 16 -hour job in that case. Cause it sounds like at the moment that's like a workaround.
+
+>>Kenneth Scally	30:07
+Yeah. It's exactly one of those. It is a workaround.
+
+>>Ellis Whelan	30:11
+It's a workaround because what you're having to do is you're having to put 16 hours in to capture four people's four hours.
+
+>>Karen Fitzsimons	30:17
+Yes.
+
+>>Ellis Whelan	30:18
+Yeah. We don't have to do that. We just, we just apply one four -hour job And then we just put four people on it And then it automatically applies that to each user. Cause what we can do as well as in your individuals, so your people within the system. So for this person, for example, I can set his standard working hours and then a rate that also applies for his hourly rate. So we can also have that as a special hourly rate. So if he works on a, let's say on a Saturday and Sunday between nine and five, we apply a rate for them as, you know, 40 pounds an hour. And now any days on Saturday and Sunday, when he does a job, it will automatically apply the hourly rate of 40 pounds. So same thing as if I do myself, so if I do Ellis again, I can then add some hourly rates in. So if we do like a today, for example, so on a Friday between 10 and four, we'll apply a special rate of 60. So now when I do a job between Friday from 10 and four, we'll automatically apply a 60 pounds to it. We can also, by the way, have like standard day rate costs, you know, you can have all of your other things logged in there as well, such as your, you know, your actual management of your, your individuals that can log expenses as well through their individual users in the field. You can manage their holidays. The guys can request holidays through Bigchange and you can accept or deny that. And it'll block their calendar out if they are off as well. So you can use it as a bit of a HR tool. Gotta be very handy. Yeah. So the guys can just request, request a time off. And if they do have jobs in the diary, when you accept it, it will, it will grab the jobs and it will ask him if you want the system to reschedule these jobs into other people's diaries and it will find gaps in the diaries that it can do that for.
+
+>>Karen Fitzsimons	31:58
+Great.
+
+>>Kenneth Scally	31:58
+Okay. Yeah. That sounds good. If I have like skill, skill sets, so like if they're handling, you know, like hazardous materials that they need, like accreditation, certification, people that have safe passes and they'd be, they'd be on the certain point of the certain areas where, where, where they do outdoor work and stuff like that.
+
+>>Ellis Whelan	32:17
+Perfect. So we can also apply that to a user. So we can say their skillset is, you know, a type of skill that we've got in the system, for example. So if I say that we've got, you know, this type of work that we can do, we can apply that so that we can also, by the way, just to give you an idea, when you are on your schedule, you've got loads of different options. So you've got the daily schedule, obviously your weekly and then your monthly schedule. But then what it will allow you to do is it'll allow you to find gaps in the diary based on who's got that skillset to be able to work outside. So for example, if you, you know, if you're looking for a gap in the diary really quickly, you can just click on who's got this accreditation and it will filter the diary based on who's got that. So you can see the clear indicator of who's free. And again, you can also put the guys into different pots. So for example, this call out one. So I've got call out a pot of call out people in my diary to give you an example of how many people I've got in my site, by the way, I've got over 300. So there's loads of people it's looking for at the moment. So if I say, right, you can see here, obviously I can scroll forever because I've got a million people in it. But if I just want to see who's in my call out team, I can just click that and it'll then refilter the diary. So I've only got these people because they're in that group. So it gives you a nice, clear, easy way to find gaps in the diary. So what I'm going to show you is how we schedule a job. So if I click new job, it's then going to create a place where I can schedule this job. So if you've already got the contact, so you know where you're going already, or you stay in burn for an example. So I'm going to go do a job at 45 stain burn road. As soon as I click this, it's going to populate who the site contact is that we've set up in the CRM and where this job is taking place. All we have to do that now is say what job we're doing. So we're going to do the clean Dublin job.
+
+>>Ellis Whelan	33:59
+You can see at the moment there's nothing here and there's nothing here because there's no worksheets that is needed at the moment because we haven't actually told it that we're doing a job. But as soon as I click the job that we're going to go do, you'll see that now there's a worksheet there and that worksheets there. So that's the one that we just designed together. So it's now going to automatically appear every time you schedule this job and it will just be there for you to see what they've got to do on the job. So now we can just give it a category of work. So this just allows you to run reporting through Bigchange. So you know how quickly did we attend site? Where we late? You know, what was the outcome of these jobs? So you can just run reporting based on what you're doing. So we'll just part of it is like a maintenance or PPM job, for example, give the job a date and time. So we're going to go today and we'll go, what time now go 937, I'll go 945 So I'm not late and then schedule the job to me. And then to add other people on, all you do is just select assistants. So if I want to send some people with him on this job, I can just.
+
+>>Ellis Whelan	34:52
+Select this person, this person, this person, and as I do that and click OK, that's now going to put the job in these people's diaries as well, but it's what it's going to do is the job will show in bold for Ellis, but the job will show faintly in the diary for these people. So the time and date is blocked out for these people, but it just means because it's not in bold, they don't actually have anything to do on this job apart from attend site and help. So this person, Ellis, is going to be the one that's filling out this worksheet if that makes sense.
+
+>>Karen Fitzsimons	35:21
+Yeah, it does. Yeah.
+
+>>Ellis Whelan	35:23
+Perfect. So then what we can do is we can then select this if we want to send that automatic message out when we're due to arrive. Or if you don't want it on, just turn it off and then save it. That will then schedule the job, the jobs in the diary done very easy. So if I now go to find Ellis, who's down here, that job is there. Showing quite easily, I'm just going to drag these jobs out because I don't know what they are. I think somebody's put them in my diary. And then, by the way, if you do want to drag and drop jobs and change them, you can just drag and drop them and just put them in somebody else's diary as easy as that. So you can just drag and drop, put it into their diary. And now I've lost all these jobs, but these person's doing them. So this job, for example, this is the one that we scheduled for ourselves. So I can send a confirmation link to the customer as well. So this is really good for residential sides of things. But what we're looking at here is the status of the job. So you can.
+
+>>Karen Fitzsimons	36:09
+Can I just ask quickly, can you send a confirmation to one client, but not to an individual client, but not every single client?
+
+>>Ellis Whelan	36:18
+Yeah, absolutely. It's completely up to you when you send these. So what we can do is, so if you see this job here, this is shown with a big red square around it. So at the moment, that's telling you that nobody's confirmed this job on the customer side. So what we can do is we can send a confirmation email. These emails are all templated, by the way, so you can design as many emails as you want, save them as a template so you don't have to write them out every time. And you can just choose which email it is that you're sending and it'll just have a different template on there. You know, it might have like confirmation links or it might be like a survey or satisfaction survey after the job. So it might have a link to your trust pilot or something. But for example, we've taken this job and we're going to send a confirmation. It's looked at where the job's taking place and what job it is. So you can see we're aiming to be at 45 Stainburn by this agreed date and time. Please click here to confirm. The customer will click a link like this and it'll take them to a page like this. All they have to do is just click confirm. And you can see at the moment still, because they haven't clicked that confirm yet, this is still showing with a red square. As soon as that customer interacts with that link And they click confirm on their side, their job's been confirmed. Now on your side, that's now going to be green. So I'm going to show you somebody is aware that you are coming to that site. So this is really good for our customers that, you know, if you attend site and somebody goes, well, I didn't know you were coming today, so you can't come in. And you can say, right, well, we're still going to have to send you a bill unfortunately, because you confirmed it. So really good for that side of things just to protect the margins of wasted journeys and stuff like that. But now we've scheduled that job. So that job is in my diary. So I can now go do that job. So I'm going to show you what it looks like from the guys in the field's perspective. So if I go to my screen sharing software, I'm just going to share the screen of the tablet that I'm holding in my hand.
+
+>>Ellis Whelan	38:01
+Bear with me just a Sec. Can you see this?
+
+>>Karen Fitzsimons	38:08
+Yeah.
+
+>>Ellis Whelan	38:09
+Perfect. So this is just what I'm holding in my hand right now. If I turn it this way, it's going to change the, there you go. I'll turn it this way. It goes like that. So basically this is what they'll see when they log into the Bigchange site. Now, are they all your own vehicles, by the way?
+
+>>Karen Fitzsimons	38:25
+Mostly.
+
+>>Ellis Whelan	38:27
+Perfect. So do you ever do vehicle checks?
+
+>>Karen Fitzsimons	38:30
+Yeah, we do. Yeah.
+
+>>Ellis Whelan	38:32
+Yeah. Perfect. So you can do them through Bigchange. So a person can fill out a vehicle check. We can make these mandatory. So every Monday morning, they have to do a vehicle check before they can receive their jobs or every Friday they have to do a vehicle check. If they log any defects or any problems on the vehicle, it'll ask them to take a photo of the problem and it'll alert you guys in the back office that somebody's raised the defects on the vehicle as well. So to give it, and that's just a little bit of a nice thing to have, but to show you what it's actually built for. So if I go to, if I'm in my site now, I can go to my jobs, for example. Click on my jobs. I've got that job scheduled for me today at 45 Stainbury. So if I click on that, I can then see the information about the site. So I've got my gate code for access as well. That clearly, clearly on there for the, uh, the person attending. I've got my site contacts information. And, uh, and I've got anything else that I may need as well on that. So if you see on the right there where it says accept or refuse job, we do turn that off by the way, pretty much everybody that I meet goes, why on earth would I want to let them refuse a job? But I'll leave it on there just because on my site, I've made it change color and stuff when they do that. So just nice things to have, but, um, but ignore that because on your site, it will not be that they will just have the job in the diary. And that's how it goes. So if I do click, accept job, it's going to tell me to start my timesheet. So fill your timesheet out. It's going to take me to that start work. Now it's going to start tracking my timesheet. It wants me to.
+
+>>Ellis Whelan	39:51
+Me to do a little bit of a health check you don't have to do this by the way this is just something that I've made as a mandatory thing whenever I start the work to make sure that I'm obviously fit and healthy. So are you fit and healthy? Have you consumed alcohol? No. Do you have correct equipment? Yes. Have you carried out all safety checks? Yes. Perfect. So now I can start my work. So if I go to that job I can click accept job you can see there that's now changed and and that's changed so in my site as well it will tell me on my calendar that's now changed to purple so somebody's accepted that job. So now what I can do is start driving So I'll now start using the sat -nav to direct me straight to that site through The Google Ways, Google Maps always And then it will also have that Eta that will send out to the customer. So if I click start driving what it's going to do is it's going to ask if I want to use a sat -nav Obviously I'm sat in an office So I'm going to click no But the guys would click yes. That will then change the status of the job to driving to site so if you go back to your schedule you'll now see that's changed to green So if I hover over it it's going to tell me as well and a little bit of information to say I'm on the way And then my Eta is 1003 And I'm 8 .8 miles away. So you know exactly when they're going to get there because you can see that quite clearly there now as well that what their Eta is based on their arrival time and then once they arrive on site they can start that job. So once we arrive they can do a little bit of a risk assessment and we can put all of your risk assessments in here as well to be filled out. I haven't put it on this job for example just because I haven't put down that we're handling hazardous materials etc but you can do that if you want to.
+
+>>Kenneth Scally	41:23
+Just a quick one there Rose was asking is there a better, she thinks the view is not good, is there a better view? Sometimes we need to see different views for different overviews so we can just see at a glance what's going on rather than you know So we're seeing the box I don't know what's in there. No But is there a better overall view? A better view to see the jobs do you mean?
+
+>>Karen Fitzsimons	41:54
+I think the monthly view you're talking about Rose is it?
+
+>>Kenneth Scally	41:58
+No I need to see like just what we go out of this sheet and back to where you're looking at the jobs for the day like Yeah this is a very like you don't know from this view what's going on. There is another view there's a monthly view as well I saw there's a monthly view here and then the weekly the weekly is the one you want actually.
+
+>>Ellis Whelan	42:22
+By the way if you want to you can see a list view so you can actually say right let's reset these filters and we can say right just show me all the jobs that are taking place today let's say so.
+
+>>Karen Fitzsimons	42:33
+The weekly one is the one we'd use on the daily.
+
+>>Ellis Whelan	42:36
+This one yeah?
+
+>>Kenneth Scally	42:36
+Yeah.
+
+>>Ellis Whelan	42:38
+By the way any job that you've done this week as well you can just go back really easily and see any job cards that have been produced on that site so if you want to go back and look at what's been done you can see really easily what's been done on that job.
+
+>>Karen Fitzsimons	42:49
+And can you drag and drop from that view as well if you want to? Yeah
+
+>>Ellis Whelan	42:52
+So if I change this job to this person you know just change it to that person. Done.
+
+>>Kenneth Scally	42:57
+Perfect. What about like this is really good and there's the stock and the assets part of it.
+
+>>Ellis Whelan	43:03
+Yes I'll get on to that I promise you I'm just gonna finish this job just gonna finish this job And I'll show you how we do it. So we'll finish it as the field operative first. So if I then start the job it's now going to ask me when I'm starting this job so you can either have it as the planned start time obviously we are on the planned start time So we'll say now start the job now that's going to start tracking their time on site. So do you know as you were saying earlier you want to see exactly when they click start job and started working for you And then this is now tracking their time on this job. So if I now go down to the bottom I've got that worksheet the Clean Dublin worksheet And if I click on that it's just this is how easy it is for them by the way to fill it out so they just click have you arrived on site? Yes. Have you got correct equipment? Yes. Please take a before photo if they click on that because it's a photo question it will just allow them to take a photo. If they do take a photo everything that you do take through Bigchange by the way is always date and time stamped to the second So it's full documentation of when and where that photo is taken it's also location And it's geolocation stamped so you've got the full proof of where and when that photo was taken and then next question might be what did you do today? You know clean site simple little question please take an after photo of the clean site again your after photo will all be date and time stamped to the second and documented fully and then you might want a final sign off from your person on site so Alice is going to sign it off sign that job off and then you might want and you don't have to do this but you might want your customer to sign it off so you might want your site contact to sign it so this is going to ask for my site contact signature now this is sort of like we've got four different methods of signature for commercial or residential so if the person is on site and is happy to sign it off
+
+>>Ellis Whelan	44:51
+Happy to sign on your tablet or phone, they can just scribble on there and sign it. Or if they don't want to touch it, let's say it's an elderly or vulnerable customer, for example, we've got three other methods of signature. So we've got a QR code that they can just scan through their own device and they can sign the job off through their own device. You can have a text message that can send out with a link to that job, or you can share that. So you can either, you can send an e -signature link that's going to be attached to that job card. So this is really good for the commercial side of things. Let's say Jane is not there, but she's your site contact. You can still send her the completed job card with an e -signature link attached to be able to sign it off.
+
+>>Kenneth Scally	45:27
+Things a lot better from a billing perspective as well.
+
+>>Ellis Whelan	45:31
+Yeah, absolutely. Yeah, absolutely. And then if you are happy to finish the job and the guys are ready to go do the next one, they just click finish job. As soon as they click finish job, it's going to say, when did you end the job? You can either have it as a planned end time or now. So you want to track the exact times that they've finished and started to make sure that you know when they've worked. End of the job. Perfect. Green thumbs up. For the guys in the field, all they have to do now is just go do the next job, same way that they just did this one.
+
+>>Kenneth Scally	45:53
+For you in the back office, immediately, as soon as they finish that job. I just want to ask a quick question. This is perfect. I think it seems like a dream come true kind of thing. My only, I want to ask actually, Aliyah, you're on the call there, Aliyah. Currently, I see we have on the people side of things, we would not be able to manage this system 100%. We would struggle. Maybe it'd be a bit better with training and some time on the account side of things. But on the actual planning side of things, in the current, what we have, we would not be able to manage this because we can barely manage the system that they have. So Aliyah has actually come on board with us. Aliyah, what do you think about this system? You've used Connect Team and more complicated systems. Is this something that you think you can use?
+
+>>Alliah Grace	46:42
+Yeah. Can you hear me? Sorry.
+
+>>Kenneth Scally	46:45
+Yeah.
+
+>>Alliah Grace	46:46
+Okay. So the only thing that is in my mind right now is, yeah, it's somehow a dream come true because it has so many features that the other apps doesn't have. So Yeah, I think it will just take some time and maybe some SOPs or guides would also help. But I can be able to navigate it. But yeah, it will take some time.
+
+>>Ellis Whelan	47:12
+By the way, to give you a bit of reassurance, we don't just give you the system and say, good luck. We are massive on support and onboarding. So we're the only job management system left in the Uk that does in -house support, which means that if you do choose Bigchange to go with, you get what we call a dedicated onboarding manager. So it's one person at Bigchange that helps look after your account. We have an interim period between Signature and what we call a go live date. So if you sign up for Bigchange, we usually say it's between 30 to 60 to maximum 90 days between Signature and going live. And that means that we give you a bit of time in between with us to help train you up on the system, help get all of your data into Bigchange as well. We help put all of your templates into Bigchange, design your worksheets with you as well. And then what we do is we do a package of 16 hours. So 16 hours can be used however you guys want to, whatever you feel comfortable with. And we say, right, you might want to do, you know, eight two -hour slots of time with us, or you might want to do 16 one -hour slots. And we can use these times to do whatever you want. So what we do is we set at the first point of, the first meeting that you would have with Bigchange would be called a scope call. So we essentially sit down and we say, right, what do we need to do with Bigchange? Where do we need to get it to? Let's help collaborate and we'll create what we call a roadmap. So we put stages in place with you guys to make sure that every time we meet with you, that we've got a clear agenda of what we need to do on that call and what we need to get into your site before that call finishes. And then what we do is we take all of your data and we help put it into Bigchange. We help design it in the way that it needs to be for you guys as well. And then we give you all full training on the system as well.
+
+>>Karen Fitzsimons	48:52
+Have you ever had somebody transfer, like how easy is it to all our clients from say Setmore over to this?
+
+>>Ellis Whelan	48:59
+If you've got them, I imagine as well, by the way, you've got them in Sage.
+
+>>Kenneth Scally	49:03
+Yeah, we have them in Sage as well. Yeah. Setmore we can bring the Csv file.
+
+>>Ellis Whelan	49:10
+Right.
+
+>>Kenneth Scally	49:11
+There you go.
+
+>>Ellis Whelan	49:11
+Yeah. Easy as that. Same way through Sage. Yeah. All you do is a Csv file export. And if I want to create all the clients in your site, by the way, we can do it in about 10 minutes. All we do is we click import And then we just choose a Csv file. And we say like contacts or contacts with the group rates alongside that, all the contract rates that we charge for each individual or the stock item list. So if you've got individual item charges for each user and then, yeah, we just upload them and then you'll have a fully built CRM in there.
+
+>>Karen Fitzsimons	49:40
+Well, I guess it won't have the intelligence to take in the scheduled jobs and who they're assigned to. That's the only thing.
+
+>>Ellis Whelan	49:48
+Yeah. So it won't look at you,
+
+>>Ellis Whelan	49:50
+Your current planned jobs, because obviously a Csv file just won't do that. What we do do is during your onboarding, your training, we'll look at all of your planned jobs that are upcoming and we'll get them into the system.
+
+>>Karen Fitzsimons	50:00
+Okay.
+
+>>Kenneth Scally	50:01
+I think with the onboarding, we'd have to look at it in two parts. So the main part, obviously, the admin part, you know, with Aliyah and that kind of thing. So the main part is the admin part and getting it scheduled.
+
+>>Ellis Whelan	50:11
+And the field operatives as well.
+
+>>Kenneth Scally	50:12
+And the other part is the billing and teaching like Jay how to use that, how to integrate and ensure the billing is correct.
+
+>>Ellis Whelan	50:19
+Absolutely. Yeah, absolutely. By the way, I want to give you a bit of reassurance, like, you know, we built that set charge against that job that we did. So if we go into this job individually, now, if I click view, we can also see what the guys have done on site. And if they've answered things they shouldn't, you can just change that. So you can delete that and change whatever you want on the job card as well. You can also change what the client sees. So if I don't want to show any of my plan, let's say if the plan duration of the job was an hour, we want to show the client how long it actually took. You can then change these filters, rejig the job card, and it will just show you different information. So it's going to show us now it actually took two minutes. And again, you can have your driving duration as hidden. So it won't show any driving duration here. So distance traveled will just disappear. And whatever you want or don't want on that job card will be there essentially. And then if you want to email that job card out, you can just email it. It'll link to your client as well in your CRM. And then you can just send that straight off.
+
+>>Kenneth Scally	51:17
+Okay. So another thing is that we're planning on rolling out, it's a new part of the service that we're doing. So this, it'd be the same. So obviously we do cleaning now. We're going to do garden and maintenance and kind of homemade. That'll work in here as well. Perfect. Yeah.
+
+>>Ellis Whelan	51:33
+We've even got them. So if I go to like new job, I'll type in grounds, grounds maintenance. Again, it will write worksheet on there. We've got a risk assessment and then a job sheet. And then all you have to do is the same thing and then send it out. You can even have little things in here where you've got extras for these types of jobs. What's the gate code? How big is the dog? Is it big, little or huge? Completely up to you. You can add all these different things in. It's completely up to you.
+
+>>Kenneth Scally	51:56
+For all our maintenance and all our handyman.
+
+>>Ellis Whelan	52:04
+Say that again. Sorry, I missed that.
+
+>>Kenneth Scally	52:06
+The stock and the assets. Yeah. Sorry about that.
+
+>>Ellis Whelan	52:09
+Yeah. Sorry.
+
+>>Kenneth Scally	52:10
+First and foremost is we have our own stock that the cleaners are using. And we kind of want to start policing that. And we kind of monitor exactly how much they use and which cleaners use and what as well. Then obviously with the equipment, we've got equipment back and it's broken or stuff is missing off. And we're like, well, who broke that? And oh, we don't know. There's no kind of control over that. Or who has it when they leave? Something small and we're not like, where? You might notice obviously the power washer. Okay, that person used the power washer. But you're not going to notice like, oh, they give us back the hoover and mop and the cleaning stuff and all of that individual.
+
+>>Ellis Whelan	52:48
+But what we do is we can either assign. So all of that is managed within Bigchange. So you've got your consumables, so everything that you charge for, whether it's materials or if you've used quantities of liquids and stuff like that. Again, you can manage all that within Bigchange with cereals as well, quantities. Bigchange can also manage your stock. So if you want to set stock reorder levels. So let's say for epoxy resin, for example, we've got 25. Once I start adding these to jobs, let's say if I get down to my last two and I've set a stock reorder level, once I get down to my last two and allocate that last one to a job, the system's going to send me an alert and it'll say, you're down to your last two of these. You need to raise a purchase order to get more. Do you want to do it through Bigchange? And again, you can manage all of your stock reorder levels. You can manage all of that within Bigchange. You can attach these to jobs. You'll know exactly where things are as well, by the way, because you can see here, this bespoke LT1000 is at this address. If somebody puts it back onto a job and they've gone to a job as well, it will show you exactly where it is. So it'll either be out of contact, it'll be on a vehicle, or it'll be allocated to an item. So you can also see exactly where things have gone. So I can see where this thing has gone and where it's gone. So five of these have gone to Bigchange warehouse. This person's allocated them onto this vehicle. One of these has gone to Jaguar Garage on this day and time. The quantity was one and it's at Aerial Kitchens and it was by Jeff. So you've got all of your viewers on exactly where things are and how much you've got and how much you charge for them if you do use them on jobs as well. And again, if you've got a stock list, you can just import that straight into Bigchange.
+
+>>Kenneth Scally	54:18
+Yeah. And then as well, what we do as well is there's certain schools that we look after. We clean the schools, but we also sell them some consumables. And how can we do that? Is there any way we can kind of put that in as well?
+
+>>Ellis Whelan	54:36
+As in like, you just sell them stuff on the job?
+
+>>Kenneth Scally	54:39
+No.
+
+>>Karen Fitzsimons	54:39
+So basically - So we do an order. I'm starting to do a stock list, sell price, buy price. So I could import -
+
+>>Karen Fitzsimons	54:49
+That into this system could I?
+
+>>Ellis Whelan	54:50
+Yeah Absolutely Yeah you just do it here you just click import And then you just take it from a csv pop it in completely and then it's in So Yeah you can absolutely do that and then if again if you want to chat if you want to send somebody like a quote with it as well you can just go straight on to your financial tab you know you can start just add a great financial document and if you want to choose things from your stock list again you can just add stock you know choose what it is with serial or makes and models or you can just add predefined items so predefined items is either going to be it's going to be something that we charge the set cost so if I just type in clean it's got all the types of things I charge for you know carry out a mega cleanse or all these different things and this can be also for your consumables as well and you can just click it add it in and then it's in there so very very easy to do it's it's literally Just You know type add add not financial items there with a all the things if you do want to you can click quote or invoice you know any of these type of financial documents let's create a quote for example And I'll tell you what actually we'll do out the back of the job that we just did to show you how easy it is on financials so if you remember this job we also applied that rate to to apply to that job so if I go into the view tab and go into the financials on this individual job it's going to automatically show me a clean job clean Dublin job is 120 quid because we charge a set price it cost us 50 quid And then it attaches the address to it as well all you have to do now to create a quote or an invoice is click create financial document you choose what document you're creating so let's say a quote you can add anything in here So any of your reference nominal department codes that'll talk to sage on that csv and again save it And that's my quote created and this just links to a Microsoft Word document so it'll look a little bit like this on mine so it won't look industry specific by the way but this is just one that I knocked up on Microsoft Word
+
+>>Ellis Whelan	56:33
+So it's got your quote for where it is what we're charging a little bit of a breakdown in what we're charging for and then off you go so you've got that quote created at the click of a button again this quote will talk to sage as well once you import it in And then you just send it straight through a Bigchange mark that sent to customer if they come back and they say yeah You're happy to do that so you can just click mark accepted I'm going to create an invoice off the back of it it's already created it for us click save invoice is created and then again you can view that view the invoice nice and easy and then send that off through a Bigchange as well
+
+>>Karen Fitzsimons	57:10
+Okay So it cut out sage then would it for invoices
+
+>>Ellis Whelan	57:13
+Yeah you can manage and send all of your invoices through Bigchange absolutely
+
+>>Kenneth Scally	57:17
+And then what all you have to do then is just export it into Bigchange uh sorry sage uh karen just for just for like with sage we still need sage to do our back return Yeah Yeah You still need management accounts and you know I mean like you still need sage
+
+>>Ellis Whelan	57:31
+Yeah you just need Bigchange in sage and that's it
+
+>>Kenneth Scally	57:34
+Okay Uh Ellis one other thing um So the crm so we kind of for the cleaning we're using a bit of hope spot at the minute Yeah we'd be able to kind of put in our pipeline in here as well wouldn't we Yeah Okay opportunities and all Yeah Okay
+
+>>Ellis Whelan	57:48
+So you can create opportunity you can have things for it so if it's for Bigchange for example create a little bit of a pipeline we'll say this is an open uh open quotation you know quote for work we'll say you know the stage of it is a new new inquiry you know we're going to say the probability of is pretty hot so probably going to order and then what we can do is we can start saying you know what what are we charging for Right We'll try for a i'm going to quote them for this i'm going to quote them for a little bit of stock as well So i've got some some materials in there thanks for that and easy that's our quote we can then go to the documents save that sales opportunity if i do click add it'll already look at what we've quoted for And then we can just create a quote off the back of it save it that's our quote easily created for the customer and we can just send that off if they do say come back out of this sales opportunity let's say and the customer says yep happy for you to come Do it now you can now say perfect let's uh mark that's uh accepted as soon as we mark is it accepted it's going to say what do you want to do so what we're going to do is we're going to assign this quote to a job because we're going to create a job off the back of this quote of course So as soon as you do that we'll click new job copy the quote over to the job as soon as you click okay It's going to take you to where we were where we schedule the job and now all you do is just go schedule that job simple as and then you can also have all the jobs that are then done as part of this quote that will be documented here as part of the sales opportunity you can tag each other in notes as well so anybody with a back office license can communicate with each other So i can tag you know my colleague in a note and say um this is going to be a customer's called up
+
+>>Karen Fitzsimons	59:24
+Yeah that'd be great like at the moment i kind of just lost off our email it's going to be you know to be able to do it
+
+>>Ellis Whelan	59:31
+So i can you know give it a type of note i can say you know quote sort of thing quote reminder you can say quote chase i can tag somebody else in it And i can add a due date so when this needs to be done by so let's say tuesday i'm going to put me as it and if And then i can add that on now once i've added it
+
+>>Ellis Whelan	59:48
+I did that on and saved it. Once I save it, my colleague Eden is now gonna get a message on email to say Ellis has tagged you in a note. If he clicks on that link in his email, it'll take him straight to this page. And then he can then open it. He can go into it, tag me back, and then say what he's done. And then if he's completed it, he can then complete this, show that it's done, and that note is now shut down. And you can also add flags on it as well. So if you need somebody to pick it up as an urgent response, you can also add an urgent flag there. You know, this needs to be done, add that on there. And then that's gonna show now that that's an urgent note that we need to chase.
+
+>>Karen Fitzsimons	01:00:24
+What about the guys, this happens a lot, like they'll go and do a site visit. And again, they're WhatsAppping us the details that I'm trying to turn into a quote. Is there something in here that they can, and then that has to go into their diary. So that's kind of a job, but it's not, it's a site visit, do you know what I mean?
+
+>>Ellis Whelan	01:00:45
+Yeah, yeah, so you can have a site visit as a job. And then what you could do is you could quite easily just have like either a worksheet.
+
+>>Karen Fitzsimons	01:00:51
+Yeah.
+
+>>Ellis Whelan	01:00:52
+As you know, what do you need on this job? You know, as soon as they complete it, you can then access that. So you can just access it and then create a quote off the back of what they're saying.
+
+>>Karen Fitzsimons	01:00:59
+So I could tell them the questions to ask, like we're gonna need this equipment, or we're gonna need that, and they can take photos.
+
+>>Ellis Whelan	01:01:05
+Yeah, absolutely, yeah. And then all you do is, it's like what we have sometimes is what we call survey jobs. So like a survey might be like, you know, attend the site and see what needs to be done.
+
+>>Karen Fitzsimons	01:01:14
+Yes, that's exactly it.
+
+>>Ellis Whelan	01:01:15
+Yeah, yeah, absolutely, we can do that, very easy.
+
+>>Karen Fitzsimons	01:01:18
+All right, okay.
+
+>>Ellis Whelan	01:01:19
+Again, any questions or anything you need to ask, you just create a worksheet. So it might just be like, you know, a little quotation or like site attendance quote worksheet, let's say.
+
+>>Karen Fitzsimons	01:01:26
+Site attendance quote worksheet, yeah. Yeah, so like - Brilliant, it saves us reinventing the wheel. Like we're kind of doing a lot of this outside of any system, so.
+
+>>Ellis Whelan	01:01:34
+Exactly, this is what it's designed for, you know, and then you literally just find that, you know, site attendance, and then you can even have a cost on there. So the guys need to, so let's say, what are we charging for, or what material is needed? Yes, or no, let's say a text question for this one. And then we'll say, what is the cost of this?
+
+>>Karen Fitzsimons	01:01:57
+It'd be like, how many hours do you think it'd take? Or what equipment do we need? Or do we need to, you know, that kind of stuff. Yeah.
+
+>>Ellis Whelan	01:02:04
+What equipment, do you have like a list of equipment as well?
+
+>>Karen Fitzsimons	01:02:08
+Yes, we do, yeah.
+
+>>Ellis Whelan	01:02:10
+Perfect, what equipment would we need? Can you give me like two examples of things that would take?
+
+>>Karen Fitzsimons	01:02:15
+Yeah, like, say, reach and watch system, or the floor buffer, or something like that.
+
+>>Ellis Whelan	01:02:20
+Floor buffer, and then that's now gonna show as an option. So they just click that, and then if there's more options, they just click what they need. And then once they've answered that, you will have everything of what they've clicked on there.
+
+>>Karen Fitzsimons	01:02:31
+Great.
+
+>>Ellis Whelan	01:02:32
+And then even if they need to, and you want them to, they can add a cost to it as well. So even if they need to add a cost question in - It'd be more so the hours I'd want them to add. How many hours and how many people? Yeah, so you can even say, you know, how many hours are we going to need? And they can either put a whole number, so it's like one, two, three, or they can put decimals, so it's like 1 .5, 1 .3. And, or they can put times, so they can put like an hour or two hours, completely up to you. But yeah, the answer's yes.
+
+>>Kenneth Scally	01:03:01
+Right. Brilliant. And there's one more thing, is how is this licensed?
+
+>>Ellis Whelan	01:03:07
+Oh, perfect, so the cost question, that's my favorite one.
+
+>>Kenneth Scally	01:03:10
+Yeah.
+
+>>Ellis Whelan	01:03:10
+It's a user per license, so it's a cost per user per license is what we charge, and it's per month. So it's just monthly reoccurring costs, and it's just a license per user.
+
+>>Kenneth Scally	01:03:22
+Okay, So what would your class, so is it our field engineers have to get a license?
+
+>>Ellis Whelan	01:03:27
+Yeah, anybody who, so this is sort of, sorry, my discovery bit now, to be fair. So how many people are actually out in the field in total?
+
+>>Kenneth Scally	01:03:36
+We're probably about, let's say, 25. 25.
+
+>>Ellis Whelan	01:03:38
+And are they always working in pairs, in groups, or are they sometimes working on their own?
+
+>>Kenneth Scally	01:03:44
+Different.
+
+>>Karen Fitzsimons	01:03:44
+Combination.
+
+>>Kenneth Scally	01:03:45
+We'd have like, let's say we built three vans, and we'd have people in vans, and then there's people on their own as well.
+
+>>Ellis Whelan	01:03:51
+Right, fine. So basically, we'd need to know, what I'd need to know is how many of them would actually ever work on their own. And if they would ever work on their own, then they'll need a license.
+
+>>Kenneth Scally	01:04:00
+Okay. Yeah, a few of them work on their own, so probably seven. And what about the admin in the back office?
+
+>>Ellis Whelan	01:04:06
+Yeah, the admin is just, again, a user per license. The only reason you need it is because you can't work off two people off one. So let's say if I logged in and you logged in at the same time on one user, it will kick one of us off.
+
+>>Kenneth Scally	01:04:19
+Yeah, yeah, yeah.
+
+>>Ellis Whelan	01:04:19
+So it's an assigned license, is what we call it, just because if there's two people, one.
+
+>>Karen Fitzsimons	01:04:24
+If we have a van, right, that generally speaking has the same three people in it all the time, would you just have one license and one login for that?
+
+>>Ellis Whelan	01:04:34
+Yes.
+
+>>Karen Fitzsimons	01:04:35
+Yeah.
+
+>>Kenneth Scally	01:04:35
+Yeah, I'd say if there's one van, it's got three of the same people. Oh, sorry. Sorry, go on. Even if there are assistants in the van.
+
+>>Ellis Whelan	01:04:43
+Sorry, I missed that. I started talking over you, sorry.
+
+>>Kenneth Scally	01:04:45
+If there's other people in the van, they can.
+
+>>Kenneth Scally	01:04:47
+And they would have to be the assistant and we need to track their time, so would we not need a license?
+
+>>Ellis Whelan	01:04:50
+Their time would be automatically tracked anyway if they are on the same job as the main operative. If the person attending starts and finishes the job, it will start and finish the job for everybody else that's assigned to that job.
+
+>>Kenneth Scally	01:05:03
+But they need a license as well?
+
+>>Ellis Whelan	01:05:04
+They wouldn't need it if they're just going as an assistant. So basically, to give you a bit of an example, let's say if there's me and I'm the main person in that van And then I always take two of my other people with me, they're never the person driving or doing the other stuff. They just need to be... They don't need a license. But by the way, if there was an off chance that them two people that are in the van with me ever go off and do their own work, then yes, they will need a license.
+
+>>Kenneth Scally	01:05:28
+Got it. Got it. All right. That's good. Yeah, some of them do. Yeah.
+
+>>Ellis Whelan	01:05:33
+Yeah. Yeah. I'd say, yeah, it's just one of those things. And I suppose, how many people are in the back office at the moment?
+
+>>Karen Fitzsimons	01:05:42
+Five, I'd say.
+
+>>Ellis Whelan	01:05:43
+Yeah. I was going to say, I'm guessing everybody at least.
+
+>>Kenneth Scally	01:05:46
+There's going to be about... Well, there'll be three. There'll be three. Let's say the three people that are here. So it'll be Rosie, Karen, Elia, and then Jay.
+
+>>Ellis Whelan	01:05:54
+Yeah.
+
+>>Kenneth Scally	01:05:55
+Would you not need one yourself, Kenneth? No, I don't want to do anything like this. We won't be changing it unless you're heavily involved in it. All right. Okay. Give me a license.
+
+>>Karen Fitzsimons	01:06:04
+I would say five.
+
+>>Kenneth Scally	01:06:07
+Yeah.
+
+>>Ellis Whelan	01:06:08
+Five is fine. Five, absolutely fine.
+
+>>Karen Fitzsimons	01:06:11
+So you're probably looking at 30, let's say, at the moment. And we're going to grow. But let's say, base the cost roughly off 30.
+
+>>Ellis Whelan	01:06:17
+Yeah. Let's base it off that. So what I'm going to do is... Well, this gives me an idea to be able to help on the cost side of things. How soon are you looking to make a decision?
+
+>>Kenneth Scally	01:06:27
+Well, look, the thing is, look, for us - We're cleaning the data in the old system. That's what we're working on now. That's nearly done. So we would need to run the two systems side -by -side for two. And anyway, so we're going to do that.
+
+>>Ellis Whelan	01:07:13
+We're going to do that 60 to 90 -day period of onboarding and all of your training for zero cost. So you won't have any cost for Bigchange until September time.
+
+>>Kenneth Scally	01:07:22
+I thought you said that, but you wasn't really.
+
+>>Ellis Whelan	01:07:24
+So it basically means that from signature to going live, it means that all of your onboarding period and all your time training and all of basically everything where you don't actually get returned from the system yet, because we're still building it, you're not paying for it.
+
+>>Karen Fitzsimons	01:07:37
+Right.
+
+>>Ellis Whelan	01:07:38
+So it just means that all that time period you get is like a little breather, really, to be able to actually invest the time into the system rather than thinking, obviously, oh my God, I'm paying this money for this system. We need to start using it sort of thing. So it just means that you can use the time to get it right, if that makes sense. But yeah, we can absolutely do that. That's something that I can do. And it just means that I can just apply as much discount as I possibly can in June to be able to obviously make it more financially viable.
+
+>>Kenneth Scally	01:08:02
+Roughly. Roughly. Even say 25, like - How much does it cost?
+
+>>Ellis Whelan	01:08:07
+Yeah. So do you want me to give you some list costs and then what I can probably get down to?
+
+>>Kenneth Scally	01:08:10
+Yeah, give us the list costs. So list costs - It's on 25.
+
+>>Ellis Whelan	01:08:13
+Say that again. So on 25?
+
+>>Kenneth Scally	01:08:15
+It's on 25.
+
+>>Ellis Whelan	01:08:16
+Yeah. Fine. And just so I know as well, would you want any, it doesn't make a difference to the price at all, by the way, just so I know what I'm quoting for. Would you want hardwired vehicle tracking or no vehicle tracking?
+
+>>Kenneth Scally	01:08:28
+We have trackers in the vans currently. So we would need to track them, but like, so we'd have to cancel the other tracking.
+
+>>Ellis Whelan	01:08:36
+What is the - If we do choose our tracking, it's free of charge with the licenses. And we also come out and we defit and refit our trackers in free of charge.
+
+>>Kenneth Scally	01:08:44
+Okay. Yeah. We would need it because we won't be sending people a message saying, like, stuff on the M50, you know what I mean?
+
+>>Ellis Whelan	01:08:50
+Yeah. Yeah. Absolutely fine. So that's fine. So it doesn't make any difference to the price, by the way, just so I know what to put on the quote. So based off, so I'll give you some list prices. So Bigchange on a user per user is 99 .95 per user per month.
+
+>>Kenneth Scally	01:09:02
+Okay. Okay. That's a lot. Okay.
+
+>>Ellis Whelan	01:09:06
+Yeah. Yeah. Okay. But you guys won't be paying that. So don't worry. So that's based on 25. So that would come out at 2 ,598 per calendar month.
+
+>>Kenneth Scally	01:09:17
+Okay. Jesus. That is very -
+
+>>Ellis Whelan	01:09:19
+But you won't be paying that. So don't worry.
+
+>>Kenneth Scally	01:09:22
+Oh no, I wouldn't be paying that.
+
+>>Ellis Whelan	01:09:24
+So what I can do is, let me just have a look at the level of discount I've got left for this month. I can work with, just a Sec.
+
+>>Kenneth Scally	01:09:35
+Right.
+
+>>Ellis Whelan	01:09:35
+So you've met nearly enough all of it. I can get it out to around 55 pound per user. So it's pretty much half price.
+
+>>Kenneth Scally	01:09:42
+Over 20 ,000. Yeah.
+
+>>Ellis Whelan	01:09:44
+All right.
+
+>>Karen Fitzsimons	01:09:48
+How long were that before then? Is it going to jump up to 99 after a year?
+
+>>Ellis Whelan	01:09:52
+No, so this is the benefit. So what it does is, because our contract terms are standard 36 month, it just means that you're locked in with that price, so nothing will increase through that time. What I can also do is, as well as obviously the three month payment deferment, I can also put into the special terms on the contract that if you do add anybody on throughout your duration of Bigchange, that we'll just do it at the exact same price as what your current users are. So there'll be no price increases. And if you do add anybody in throughout that time, we'll just do it at the exact same cost.
+
+>>Kenneth Scally	01:10:24
+Yeah. I can think about it. It's a lot of money. It is a good system. Maybe we can have a look at what would, if the assistance in the vans and stuff don't need it, then, you know, obviously it'd be a bit better, but really you need it. Can you show me the payroll side of things, how it tracks for payroll?
+
+>>Ellis Whelan	01:10:40
+Yeah, so the payroll is, well, it's mainly handled within Sage, to be fair, but the payroll is obviously payroll numbers that you'll put within Bigchange that will correlate with that through export import.
+
+>>Kenneth Scally	01:10:51
+Okay. Yeah, that's fine. Yeah. So basically we'd be able to take their hours that are on the job.
+
+>>Ellis Whelan	01:10:55
+Yeah.
+
+>>Kenneth Scally	01:10:55
+Yeah, absolutely. Yeah. Yeah. Okay. Okay. And look, is that the best price you can do?
+
+>>Ellis Whelan	01:11:01
+It's pretty much using everything that I've got to be able to work with. Yeah. So it means that you won't pay anything until September. And then when you do get your first invoice, it's 30 day payments anyway. So probably mid October. Yeah. I can, if I apply, if I apply every bit of discount I've got for this month, nobody else will be getting a good deal this month. That's for sure. But, um, I could do, uh, I could get it down to around 50 pounds per user. That's with hard tracking as well, by the way.
+
+>>Karen Fitzsimons	01:11:26
+So 50 by 25.
+
+>>Kenneth Scally	01:11:28
+50 by 25.
+
+>>Ellis Whelan	01:11:29
+And that's, that's the kitchen sink going at that.
+
+>>Kenneth Scally	01:11:32
+Right. Okay. Well, look, what we'll do, what we'll do is we'll, is we'll have a look and anyway, and, um, we've definitely, cause like, look, it's a really, really good, it's a really good system. Um, and we kind of, we like, look, it's, it's taken all the boxes for us.
+
+>>Ellis Whelan	01:11:48
+Yeah.
+
+>>Kenneth Scally	01:11:48
+Um, but again, it's the cost side of it where like, we, we haven't budgeted that much right now. Um, But what's your budget?
+
+>>Ellis Whelan	01:11:57
+How far off it are we?
+
+>>Kenneth Scally	01:12:00
+I don't know. I would have to sit down, but like, like, look, it's, it's, it's a bit off it.
+
+>>Ellis Whelan	01:12:04
+Like, you know what I mean?
+
+>>Kenneth Scally	01:12:04
+We didn't expect it to be this there. This would be just an additional, that's huge. You know what I mean? Like if, if, even if we take away set more and, and the likes of thing, we're still on way over budget, you know, Probably three, not even 300 or something like that. 350. Yeah, 350 including all the like, all the different prices. Look, no, look, like, look, it is, it is a really good product.
+
+>>Karen Fitzsimons	01:12:24
+Um, But you're looking at over triple the price, but it is, it is really good.
+
+>>Ellis Whelan	01:12:29
+Um, the thing is like, it's one of them things where if you were to, if you were to, we always say like, you know, if, if, if you're aware there's room for improvement and it gives you the return on, on investment, there's also like the time that it gives you back and, you know, you can't really put a price on that. Then also like the clarity of everything that you get, you know, you get the full overview. You've got all the client communication, your tracking is included. Um, you know, it's one of them things where it's obviously it's an outlay for a system, but the thing is with Bigchange, what you're never going to have to do is look for another system.
+
+>>Karen Fitzsimons	01:12:56
+You never have to mind.
+
+>>Ellis Whelan	01:12:58
+Now our biggest users of Bigchange, we've got over 2 ,500 field users, um, all the way down to your woman bonds, um, that use Bigchange just for what it gives you on return. You know, you've got your full AI brain built into Bigchange. Um, you've got your accounts listed, you've got everything to be able to manage within one place. Um, and you know, it starts to a lot of us, a lot of our return on investment case studies all come from the time that you get back. You know, it's all these like chasing around for these little bits that can cause headache, that it just gives you quite a clear indicator, uh, as well as obviously the ability to manage them. And it's a system where I know some, I don't know who it was that mentioned, apologies, but somebody mentioned on the call that you guys are growing. Um, and you know, it's definitely a system that facilitates a level of growth. And if, if you are a wrap, I mean, you guys are a very sizable business as it is, you know, 25, 30 field users and people in the business in total is a, is a, is a good size business. Um, so if you, you know, if it's, if it's still on the grow, I'd say it's definitely something.
+
+>>Karen Fitzsimons	01:13:51
+It's definitely on the grow and I can see the benefit, but it's just at the moment you're looking at 1250 a month.
+
+>>Ellis Whelan	01:13:57
+Yeah.
+
+>>Kenneth Scally	01:13:58
+Yeah.
+
+>>Ellis Whelan	01:13:58
+Yeah. I'd also say, you know, if, if, if let's, let's imagine, you know, if, if all these gaps in between what we're missing here, if you were to, you know, if there's big, if big changes, the system that solves it, let's say if there was a person that you could get in to come do all this work that could fix all these and bridge all these gaps, what would their wage be per month? If you know what I mean? You know, how much would it cost to employ somebody to do all this? Um, a lot more than 1250 a month. That's for sure.
+
+>>Kenneth Scally	01:14:22
+I know it's a good system And I think we need to look at the people we have now as well, because, you know, I suppose the current situation would not manage this situation would not manage this. So we have to really look at that.
+
+>>Ellis Whelan	01:14:33
+And of course, by the way, start with just less, less users, um, and then just see how you get on with it. But it's completely up to you.
+
+>>Kenneth Scally	01:14:39
+Yeah. I mean, we need to have an internal meeting as well. And what we'll do is.
+
+>>Kenneth Scally	01:14:45
+Is we'll come back to you within the next week.
+
+>>Ellis Whelan	01:14:48
+Yeah, yeah, absolutely fine. If you want to have another look at it again, if you want to, you know.
+
+>>Kenneth Scally	01:14:51
+Yeah, we're probably going to have more questions.
+
+>>Ellis Whelan	01:14:53
+We're probably going to have more. Let's do it, let's do it. I mean, I'll have a chat and see what you think.
+
+>>Kenneth Scally	01:14:57
+And then if you want to, you know, we can always go to a meeting. It's an all -rounder. It is. It's taken all the - My concern is the people that we have managing it. We need to really look at this. Yes. It's all right having all these things, but like, it's s*** in, s*** out. So like, if we put c*** information in, it's not managed right, it's not going to be right either. The same situation as we have now. So we need to look at this and just make sure that - You're absolutely right, yeah. We've got the right people doing the right things and that, you know, people that are capable of using this system. You know, there's not someone, we can't even do set more, we can't use this. Do you know what I mean?
+
+>>Ellis Whelan	01:15:32
+One thing I'd say is obviously, you know, it depends on, I don't know how much level of support that you have with them, but you get a lot of training and support with Bigchange, you know, a lot. So
+
+>>Kenneth Scally	01:15:40
+Yeah,
+
+>>Ellis Whelan	01:15:40
+I mean, Yeah, if you are worried about people being able to adapt and use the system, you know, we will, you won't have that uplift on training.
+
+>>Kenneth Scally	01:15:48
+We'll do all that. We're looking at, we're looking at our people as we grow and stuff as well, anyway. But the likes of that 16 hours, like that would really kind of help us, kind of, before we pull the plug on set more. That is what we're doing. And kind of everything fully set up and running. And then when we go live, we go live kind of thing, you know what I mean? I get that, yeah. And look, it is all about training. It is all about kind of making sure that everyone is trained. Like you can train people, that's not an issue, you know what I mean? But it's how, it's who's training them and how they're trained is. Absolutely. Absolutely.
+
+>>Ellis Whelan	01:16:23
+And we're also, you know, if you ever need us as well, we're the only ones left in the Uk in job management space as well that do 24 hour in -house customer service. So if you call us 365 days, 24 hours a day, we have a NSLA in under 60 seconds and it will always be somebody within this building that will answer the phone. That's a Bigchange expert. So you won't ever, we don't do any overseas call centers that log tickets or anything like that. Everything is in -house.
+
+>>Kenneth Scally	01:16:48
+Okay. Okay, well look, I really like the system. I do have some concerns on our side. So let me talk to the guys and we'll have to think about it.
+
+>>Ellis Whelan	01:16:54
+Yeah, absolutely fine. If you do have any questions or anything, I'll be sales. I'll drop you an email after this and you can either drop me an email or give me a call, whatever's easy for you guys. And if you do wanna have a further look into the system just to answer some questions, just let me know. I'm more than happy to just schedule some more time out.
+
+>>Kenneth Scally	01:17:09
+Okay, cool. All right. Thanks a million, Alice.
+
+>>Ellis Whelan	01:17:12
+Have a good weekend. No worries. Lovely to meet you all. Take care.
+
+>>Kenneth Scally	01:17:14
+Thanks a million. Bye.
+
+>>Ellis Whelan	01:17:15
+Bye.
+
